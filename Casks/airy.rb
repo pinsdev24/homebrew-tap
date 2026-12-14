@@ -1,6 +1,6 @@
 cask "airy" do
-  version "0.1.0"
-  sha256 "03d7487cb0dad38fb6edcc476d7628bf53c0acacfe068da52fe244ec6febad12"
+  version "0.1.1"
+  sha256 "52bdc0087bd3e8be33b5cf30715ad12e9c87e5a37da9fee596b701299f29e950"
 
   url "https://github.com/pinsdev24/airy/releases/download/v#{version}/Airy-#{version}.dmg"
   name "Airy"
